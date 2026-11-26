@@ -338,6 +338,9 @@ export const archivo = [
 							}, {
 								title: "Historia de las iglesias",
 								ruta: "/componente bienestar/Estructura Urbana/Sistema de equipamientos/Iglesias",
+							},{
+                                title: "Colegios",
+								ruta: "/componente bienestar/Estructura Urbana/Sistema de equipamientos/Colegios",
 							},
 						]
 					},

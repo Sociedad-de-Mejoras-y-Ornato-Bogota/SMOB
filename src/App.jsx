@@ -68,6 +68,7 @@ import Pppym from './pages/Comp-Bienestar/Infraestructura/SistemaEspacioPublico/
 import Equipamientos from './pages/Comp-Bienestar/Infraestructura/SistemaEspacioPublico/Equipamientos';
 import SistemaS from './pages/Comp-Bienestar/Infraestructura/SistemaServiciosPublicos';
 import Iglesias from './pages/Comp-Bienestar/Infraestructura/SistemaEspacioPublico/Iglesias';
+import Colegios from './pages/Comp-Bienestar/Infraestructura/SistemaEspacioPublico/Colegios';
 import AguaYAcueducto from './pages/Comp-Bienestar/Infraestructura/Acueducto';
 import Acueductoclase from './pages/Comp-Bienestar/Infraestructura/Acueductoclase';
 import SGas from './pages/Comp-Bienestar/Infraestructura/Gas';
@@ -215,6 +216,7 @@ const App = () => {
           <Route path="/componente bienestar/Estructura Urbana/Sistema de equipamientos/Equipamentos" Component={Equipamientos} />
           <Route path="/componente bienestar/Estructura Urbana/Sistema de equipamientos/Salud en Bogotá" Component={SaludBogota} />
           <Route path="/componente bienestar/Estructura Urbana/Sistema de equipamientos/Iglesias" Component={Iglesias} />
+          <Route path="/componente bienestar/Estructura Urbana/Sistema de equipamientos/Colegios" Component={Colegios} />
           <Route path="componente bienestar/Estructura urbana/Vivienda" Component={Vivienda} />
           <Route path="componente bienestar/Estructura-urbana/Vivienda/Estudiodevivienda" Component={Estudiodevivienda} />
           <Route path="componente bienestar/Estructura-urbana/Vivienda/Ejerciciodevivienda" Component={Ejerciciodevivienda} />
